@@ -30,8 +30,8 @@ pytest==9.2.0
 pytest-cov==7.1.0
 
 # Linting
-ruff==0.17.4
-mypy==2.4.1
+ruff==0.17.8
+mypy==2.5.0
 
 # Utilities
 numpy==2.5.4
